@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-cream text-gray-800; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+[dir="rtl"] body { font-family: Heebo, "Noto Sans Hebrew", Arial, sans-serif; }
+
+.container-padded { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+
+.card { @apply bg-white rounded-xl shadow-soft; }
+
+.btn-primary { @apply bg-moss text-white rounded-full px-6 py-3 font-semibold hover:brightness-110 hover:shadow-lg transition-transform duration-200 active:scale-[0.98]; letter-spacing: 0.2px; }
+.btn-secondary { @apply bg-rose text-gray-900 rounded-full px-5 py-2 font-medium hover:shadow-md; }
+
+.badge { @apply absolute top-2 right-2 bg-moss text-white text-xs px-2 py-1 rounded-full shadow; }
+
+@layer components {
+  .display-title { @apply font-bold tracking-tight leading-[1.08] text-4xl md:text-5xl lg:text-6xl; }
+  .lead { @apply text-base md:text-lg lg:text-xl opacity-90; }
+  .section { @apply container-padded py-14 md:py-20; }
+  .pill { @apply inline-flex items-center gap-2 bg-white/70 text-gray-800 rounded-full px-4 py-2 shadow-soft border; }
+}
+
+
